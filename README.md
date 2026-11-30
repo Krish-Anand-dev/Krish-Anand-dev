@@ -24,8 +24,8 @@ $ cat now.txt
 
 ### Things I've Built
 
-**[E-TAP](https://github.com/Krish-Anand-dev/E-TAP)** · [live](https://e-tap-azure.vercel.app) · [demo](https://youtu.be/g9FI-taiW0E)  
-Forward it a sketchy email and get a straight answer: is this phishing, why, and what do I do? It reads headers, links, QR codes and attachments, and if you want, it detonates the attachment in your own VM and watches what it does.
+**[E-TAP](https://github.com/Krish-Anand-dev/E-TAP)** · [live](https://e-tap-azure.vercel.app) · [demo](https://youtu.be/wNBdwVTq4-0) · [docs](https://classy-particle-fa3.notion.site/E-TAP-Documentation-4262ec83607681e5b3e7c3d2e7069d4e)  
+Cats catch fish, mine catches phish. Give it a suspicious email or message and get a straight answer: how risky, why, and what to do next. Upload it, paste it, check it from Gmail or forward it on WhatsApp (in preview). It reads headers, links, QR codes and attachments, maps findings to MITRE ATT&CK, connects campaigns on a threat graph, and if you want, detonates the attachment in your own VM against 63 behaviour rules. Eight versions in, from a Smart India Hackathon project to this.
 
 **[binja-goresym](https://github.com/Krish-Anand-dev/binja-goresym)** · [PR #94 → mandiant/GoReSym](https://github.com/mandiant/GoReSym/pull/94)  
 Stripped Go binaries are a pain. This brings Mandiant FLARE's GoReSym to Binary Ninja: types, interfaces, function names, all restored.
